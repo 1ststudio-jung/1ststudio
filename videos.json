@@ -1,23 +1,22 @@
+
 {
   "items": [
     {
       "id": "short01",
-      "title": "brand film",
+      "title": "MUA STUDIO brand film",
       "date": "DEC 2026",
       "category": "film",
       "type": "youtube",
       "src": "FUnh621kptw",
       "aspect": "9:16"
-    }
-  ]
-   "items": [
+    },
     {
       "id": "short02",
-      "title": "brand film",
+      "title": "미소컬러텍 행사 스케치",
       "date": "DEC 2026",
       "category": "film",
       "type": "youtube",
-      "src": "FM9aDLWz5KpM",
+      "src": "FM9aDLWz5KpM"
     }
   ]
 }
