@@ -10,9 +10,9 @@
   --line: #d9d3c9;
   --dark: #1b1917;
   --ease: cubic-bezier(.22, 1, .36, 1);
-  --serif: "Cormorant Garamond", "Noto Serif KR", Georgia, serif;
-  --label: "Jost", Pretendard, -apple-system, "Segoe UI", sans-serif;
-  --sans: "IBM Plex Sans KR", Pretendard, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+--serif: "Cormorant Garamond", Pretendard, Georgia, serif;
+--sans: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif;
+   --label: "Jost", Pretendard, -apple-system, "Segoe UI", sans-serif;
   --headerfont: "myfont", sans-serif;
   --pad: clamp(20px, 5vw, 72px);
   --section: clamp(72px, 10vw, 140px);
@@ -410,45 +410,59 @@ img { display: block; max-width: 100%; }
 .conversation-form input[type="text"]:focus, .conversation-form select:focus, .conversation-form textarea:focus { border-bottom-color: var(--accent); outline: none; }
 
 /* =========================================================
-   데스크톱(≥ 981px)만 글자 크기 키움 — 모바일은 그대로
+   데스크톱(≥ 981px) 타이포 정리 — 모바일은 그대로
    ========================================================= */
+body { word-break: keep-all; }   /* 한글이 단어 단위로 줄바꿈 */
+
 @media (min-width: 981px) {
-  body { font-size: 16px; }
-  .site-header { padding: 32px var(--pad); }
-  .brand strong { font-size: 34px; }
-  .main-nav a { font-size: 14px; letter-spacing: .24em; }
-  .eyebrow, .section-heading .eyebrow { font-size: 13px; }
-  .section-heading h2 { font-size: clamp(48px, 5.2vw, 76px); }
-  .section-heading-desc, .page-title-desc { font-size: 17px; }
-  .page-title h1 { font-size: clamp(72px, 8vw, 120px); }
-  .main-hero { min-height: min(84vh, 820px); }
-  .hero-lead { font-size: 21px; }
-  .hero-kicker, .hero-note, .hero-slider-control { font-size: 12px; }
-  .category-link-overlay span { font-size: 14px; }
-  .category-link-overlay p { font-size: 15px; }
-  .why-us-num, .process-step-num { font-size: 42px; }
-  .why-us-card h3 { font-size: 15px; }
-  .why-us-card p { font-size: 16px; }
-  .process-step-label { font-size: 19px; }
-  .process-step-sub { font-size: 14px; }
-  .final-cta-content span { font-size: 17px; }
-  .intro-text-contact, .price-cta-button, .portfolio-bridge-button, .conversation-submit { font-size: 13px; }
-  .portfolio-filters button { font-size: 13px; }
-  .price-notice p { font-size: 15px; }
-  .price-group h3 { font-size: clamp(36px, 3.8vw, 52px); }
-  .price-group-num { font-size: 12px; }
-  .price-detail-list li { font-size: 15px; }
-  .price-table td { font-size: 18px; }
-  .price-table-note { font-size: 14px; }
-  .faq-group-title { font-size: 13px; }
-  .faq-question { font-size: 18px; }
-  .faq-answer p { font-size: 16px; }
-  .conversation-intro { font-size: 16px; }
-  .conversation-form label > span { font-size: 12px; }
-  .conversation-form input[type="text"], .conversation-form select, .conversation-form textarea { font-size: 18px; }
-  .contact-row span { font-size: 12px; }
-  .contact-row strong { font-size: 16px; }
-  .video-title { font-size: 17px; }
-  .site-footer span, .site-footer p { font-size: 14px; }
-  .site-footer nav { font-size: 12px; }
+  body { font-size: 15px; }
+  .site-header { padding: 24px var(--pad); }
+  .brand strong { font-size: 26px; letter-spacing: .2em; }
+  .main-nav a { font-size: 12px; letter-spacing: .26em; }
+
+  .eyebrow, .section-heading .eyebrow { font-size: 11px; }
+  .section-heading h2 { font-size: clamp(38px, 4vw, 56px); }
+  .section-heading-desc, .page-title-desc { font-size: 15px; }
+  .page-title h1 { font-size: clamp(56px, 6.5vw, 96px); }
+
+  .main-hero { min-height: min(80vh, 780px); }
+  .hero-copy h1 { font-size: clamp(56px, 8vw, 120px); }
+  .hero-lead { font-size: 17px; }
+  .hero-kicker, .hero-note, .hero-slider-control { font-size: 11px; }
+
+  .category-link-overlay span { font-size: 12px; }
+  .category-link-overlay p { font-size: 13px; }
+
+  .why-us-num, .process-step-num { font-size: 34px; }
+  .why-us-card h3 { font-size: 13px; }
+  .why-us-card p { font-size: 14.5px; }
+  .process-step-label { font-size: 17px; }
+  .process-step-sub { font-size: 13px; }
+
+  .final-cta-content p { font-size: clamp(40px, 5.4vw, 76px); }
+  .final-cta-content span { font-size: 15px; }
+  .intro-text-contact, .price-cta-button, .portfolio-bridge-button,
+  .conversation-submit, .portfolio-filters button { font-size: 12px; }
+
+  .price-notice p { font-size: 13.5px; }
+  .price-group h3 { font-size: clamp(30px, 3vw, 42px); }
+  .price-group-num { font-size: 11px; }
+  .price-detail-list li { font-size: 14px; }
+  .price-table td { font-size: 16px; }
+  .price-table-note { font-size: 13px; }
+
+  .faq-group-title { font-size: 12px; }
+  .faq-question { font-size: 16px; }
+  .faq-answer p { font-size: 15px; }
+
+  .conversation-intro { font-size: 15px; }
+  .conversation-form label > span { font-size: 11px; }
+  .conversation-form input[type="text"], .conversation-form select,
+  .conversation-form textarea { font-size: 16px; }
+  .contact-row span { font-size: 11px; }
+  .contact-row strong { font-size: 15px; }
+
+  .video-title { font-size: 16px; }
+  .site-footer span, .site-footer p { font-size: 13px; }
+  .site-footer nav { font-size: 11px; }
 }
