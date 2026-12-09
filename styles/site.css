@@ -10,8 +10,8 @@
   --line: #d9d3c9;
   --dark: #1b1917;
   --ease: cubic-bezier(.22, 1, .36, 1);
---serif: "Cormorant Garamond", Pretendard, Georgia, serif;
---sans: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif;
+--serif: "myfont", "Cormorant Garamond", Pretendard, Georgia, serif;
+   --sans: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Segoe UI", sans-serif;
    --label: "Jost", Pretendard, -apple-system, "Segoe UI", sans-serif;
   --headerfont: "myfont", sans-serif;
   --pad: clamp(20px, 5vw, 72px);
